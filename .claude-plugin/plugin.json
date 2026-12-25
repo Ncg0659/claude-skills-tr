@@ -1,0 +1,19 @@
+{
+  "name": "skills-tr",
+  "displayName": "Skills TR",
+  "version": "1.1.0",
+  "description": "Türkçe çalışan 3 skill: kanıta dayalı hata avcısı, asistanlar arası devir notu ve mobil web oyunu testçisi.",
+  "author": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "homepage": "https://github.com/Ncg0659/claude-skills-tr",
+  "repository": "https://github.com/Ncg0659/claude-skills-tr",
+  "license": "MIT",
+  "keywords": [
+    "turkish",
+    "debugging",
+    "handoff",
+    "mobile-testing"
+  ]
+}

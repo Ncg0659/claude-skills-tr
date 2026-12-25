@@ -1,0 +1,15 @@
+{
+  "name": "skills-tr",
+  "owner": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "description": "Türkçe çalışan 3 skill: kanıta dayalı hata avcısı, asistanlar arası devir notu ve mobil web oyunu testçisi.",
+  "plugins": [
+    {
+      "name": "skills-tr",
+      "source": "./",
+      "description": "Türkçe çalışan 3 skill: kanıta dayalı hata avcısı, asistanlar arası devir notu ve mobil web oyunu testçisi."
+    }
+  ]
+}

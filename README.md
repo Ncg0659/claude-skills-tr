@@ -5,6 +5,10 @@ Claude Code, claude.ai ve SKILL.md formatını okuyan diğer ajanlarla çalış�
 
 > Ajanınız hatayı tahminle "düzeltip" çalışan şeyi bozuyor mu? Codex'e geçince ne yapıldığı kayboluyor mu? Mobil oyununuz iPhone'da sensör izni vermiyor mu? Bu paket tam olarak bunlar için.
 
+![hata-avcisi öncesi ve sonrası: tahminle düzeltme yerine kök neden, kanıt ve dürüst test sonucu](assets/demo.png)
+
+*Skill'in istediği rapor biçimini gösteren örnek çizim.*
+
 | Skill | Ne yapar | Ne zaman devreye girer |
 |---|---|---|
 | 🔎 **hata-avcisi** | Önce hatayı yeniden üretir, kök nedeni kanıtlar, sonra en küçük düzeltmeyi yapar. İki tahmin tutmazsa durur ve veri ister. | "çalışmıyor", hata mesajı, çökme, yanlış değer |
@@ -23,15 +27,30 @@ Bu skill'lerin hepsi aynı ilkeye dayanır: **gözlenen, doğrulanan ve varsayı
 
 ## Kurulum
 
-### Claude Code
+**Claude Code** (eklenti olarak, terminalde iki komut)
+```bash
+claude plugin marketplace add Ncg0659/claude-skills-tr
+claude plugin install skills-tr@skills-tr
+```
+
+**Codex, Cursor ve `SKILL.md` okuyan diğer ajanlar**
+```bash
+npx skills add Ncg0659/claude-skills-tr
+```
+Tek bir skill için sonuna `--skill hata-avcisi` ekleyin.
+
+**claude.ai**: Her skill klasörünü (ör. `skills/hata-avcisi`) ayrı bir `.zip` yapın ve skill yükleme bölümünden ekleyin.
+
+<details>
+<summary>Elle kurulum</summary>
+
 ```bash
 git clone https://github.com/Ncg0659/claude-skills-tr.git
+mkdir -p ~/.claude/skills
 cp -r claude-skills-tr/skills/* ~/.claude/skills/
 ```
 Sadece bir projede kullanmak için `~/.claude/skills/` yerine projenin `.claude/skills/` klasörüne kopyalayın.
-
-### claude.ai
-Her skill klasörünü (ör. `skills/hata-avcisi`) ayrı bir `.zip` yapın ve claude.ai'nin skill yükleme bölümünden ekleyin.
+</details>
 
 ## Örnek
 
@@ -57,7 +76,9 @@ Yeni Türkçe skill fikirleri ve düzeltmeler için PR ve issue açabilirsiniz. 
 
 ### English
 
-Three practical agent skills that make AI coding assistants work and report in **Turkish**: an evidence-first bug hunter, an honest cross-assistant handoff note, and a mobile web game tester. Install by copying `skills/*` into `~/.claude/skills/`.
+Three practical agent skills that make AI coding assistants work and report in **Turkish**: an evidence-first bug hunter, an honest cross-assistant handoff note, and a mobile web game tester. Install with `npx skills add Ncg0659/claude-skills-tr`.
+
+İşinize yaradıysa bir ⭐, paketi başka Türkçe geliştiricilerin de bulmasını sağlar.
 
 ## Lisans
 MIT
